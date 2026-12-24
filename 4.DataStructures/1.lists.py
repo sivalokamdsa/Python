@@ -15,12 +15,19 @@
 # chars = list("Hello World")
 # print(chars)
 # print(len(chars))
-# --------------------------------------------------------------------------------------------#
-#                                  Acessing elements in a list                                #
-# -----------------------------------------------------------------#--------------------------#
-letters = ["a", "b", "c", "d", "e"]
-print(letters[0])
-print(letters[0:])
-print(letters[:-1])
-print(letters[::-1])
-print(letters[::-2])
+
+arr = [1, 2, "data", 4, 5]
+arr = [[0, 1], [2, 3]]
+print(arr)
+print(type(arr))
+
+zeros = [0] * 10
+numbers = list(range(1, 11, 2))
+print(zeros + numbers)
+
+name = list("Siva Lokam")
+print(type(name))
+print(name[0])
+
+name = "temp"
+print(len(name))
